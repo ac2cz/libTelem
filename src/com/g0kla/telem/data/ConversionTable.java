@@ -67,6 +67,14 @@ public class ConversionTable {
 		} else if (format[conversion].equalsIgnoreCase("Date")) {
 			Date dt = new Date((long) val*1000);
 			s = dateFormatSecs.format(dt);
+		} else if (format[conversion].equalsIgnoreCase("Raw1")) {
+			s = toByteString(rawValue,1);
+		} else if (format[conversion].equalsIgnoreCase("Raw2")) {
+			s = toByteString(rawValue,2);
+		} else if (format[conversion].equalsIgnoreCase("Raw3")) {
+			s = toByteString(rawValue,3);
+		} else if (format[conversion].equalsIgnoreCase("Raw4")) {
+			s = toByteString(rawValue,4);
 		} else if (format[conversion].equalsIgnoreCase("Raw8")) {
 			s = toByteString(rawValue,8);
 		} else if (format[conversion].equalsIgnoreCase("Raw10")) {
